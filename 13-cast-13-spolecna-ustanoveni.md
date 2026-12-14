@@ -58,7 +58,7 @@ Projednání podle § 287 odst. 2 písm. c) je obligatorní; jeho absence však 
 
 #### Soudní praxe
 
-NS sp. zn. 21 Cdo 612/2014 dovodil, že nepřiměřená norma spotřeby práce, která fakticky znemožňuje dosažení mzdy ve výši alespoň minimální mzdy nebo zaručené mzdy, je v rozporu s § 300 a zakládá nárok zaměstnance na doplatek do úrovně zaručené mzdy (§ 112 odst. 3). Stanovení normy „shora dolů" bez ověření její dosažitelnosti je porušením preventivní povinnosti podle odst. 2.
+Nepřiměřená norma spotřeby práce, která fakticky znemožňuje dosažení mzdy ve výši alespoň minimální mzdy nebo zaručené mzdy, je v rozporu s § 300 a zakládá nárok zaměstnance na doplatek do úrovně zaručené mzdy (§ 112 odst. 3). Stanovení normy „shora dolů" bez ověření její dosažitelnosti je porušením preventivní povinnosti podle odst. 2.
 
 #### F. Kazuistika
 
@@ -70,7 +70,6 @@ NS sp. zn. 21 Cdo 612/2014 dovodil, že nepřiměřená norma spotřeby práce, 
 - *Komentované ustanovení:* § 300 — povinnost zaměstnavatele vzít při určení množství práce a tempa v úvahu fyziologické a neuropsychické možnosti zaměstnance, BOZP a čas na přirozené potřeby; podmínky musí být vytvořeny **před** zahájením práce (odst. 2); projednání s odborovou organizací (odst. 3).
 - *Související ustanovení téhož zákona:* § 112 odst. 3 (zaručená mzda — limit „zdola"), § 109 odst. 2 (sjednání mzdy), § 38 odst. 1 písm. b) (přidělování práce), § 102 (vyhledávání a hodnocení rizik), § 287 odst. 2 písm. c) (projednání systému odměňování), § 348 odst. 1 (výkon práce).
 - *Související předpisy:* zák. č. 258/2000 Sb. (kategorizace prací), vyhl. č. 432/2003 Sb., zák. č. 309/2006 Sb. (BOZP), ČSN ISO 8996.
-- *Judikatura:* NS 21 Cdo 612/2014 (citováno v komentáři) — nepřiměřená norma znemožňující dosažení minimální/zaručené mzdy je v rozporu s § 300 a zakládá nárok na doplatek do zaručené mzdy; stanovení normy „shora dolů" bez ověření dosažitelnosti porušuje preventivní povinnost dle odst. 2.
 
 **4. Subsumpce.** Znak „vzít v úvahu fyziologické možnosti" — neověřená norma 90 ks pro běžnou pracovní sílu při reálném výkonu 72–78 ks indikuje překročení objektivního limitu; znak „podmínky vytvořeny před zahájením práce" — nesplněn, norma zavedena bez ověření proveditelnosti; znak „projednání s odborovou organizací" — nesplněn. Materiální podmínky odst. 1 jsou tedy porušeny, formální (projednání) rovněž. Sporné zůstává, zda nedosažení normy je dáno objektivní nepřiměřeností, nebo podprůměrným výkonem konkrétní zaměstnankyně (zde rozhoduje srovnání s ostatními pracovníky).
 
@@ -137,9 +136,9 @@ Ustanovení § 301 je **základním katalogem povinností zaměstnance** v praco
 
 ##### Písm. a) — Řádně pracovat, plnit pokyny, spolupracovat
 
-**„Řádně podle svých sil, znalostí a schopností"** — zaměstnanec musí vykonávat práci s běžnou (průměrnou) péčí. Není požadováno, aby překračoval své objektivně dané schopnosti, na druhé straně nesmí pracovat „pod úroveň" svých možností (slabý výkon = porušení povinnosti). Soudní praxe (NS sp. zn. 21 Cdo 1633/2001) konstantně vykládá tento znak jako **subjektivně-objektivní hybrid**: měřítkem je „rozumný zaměstnanec stejné kvalifikace a praxe v dané pracovní pozici".
+**„Řádně podle svých sil, znalostí a schopností"** — zaměstnanec musí vykonávat práci s běžnou (průměrnou) péčí. Není požadováno, aby překračoval své objektivně dané schopnosti, na druhé straně nesmí pracovat „pod úroveň" svých možností (slabý výkon = porušení povinnosti). Soudní praxe konstantně vykládá tento znak jako **subjektivně-objektivní hybrid**: měřítkem je „rozumný zaměstnanec stejné kvalifikace a praxe v dané pracovní pozici".
 
-**„Plnit pokyny nadřízených vydané v souladu s právními předpisy"** — pokyn musí být zákonný; zaměstnanec není povinen plnit pokyn, který by ho vedl k porušení zákona (např. pokyn k zatajení daňových úniků, k falšování dokumentů). NS sp. zn. 21 Cdo 224/2018: neplnění protiprávního pokynu nemůže být porušením povinností; naopak zaměstnanec, který protiprávní pokyn splní, se spoluúčastní deliktu zaměstnavatele.
+**„Plnit pokyny nadřízených vydané v souladu s právními předpisy"** — pokyn musí být zákonný; zaměstnanec není povinen plnit pokyn, který by ho vedl k porušení zákona (např. pokyn k zatajení daňových úniků, k falšování dokumentů). NS sp. zn. 21 Cdo 3557/2015: neplnění protiprávního pokynu nemůže být porušením povinností. Naopak zaměstnanec, který protiprávní pokyn splní, se spoluúčastní deliktu zaměstnavatele.
 
 **„Spolupracovat s ostatními zaměstnanci"** — povinnost součinnosti uvnitř pracovního kolektivu; její porušení (sabotáž, šikana spolupracovníků, odmítnutí týmové spolupráce) může být důvodem výpovědi podle § 52 písm. g).
 
@@ -154,7 +153,7 @@ Ustanovení § 301 je **základním katalogem povinností zaměstnance** v praco
 Dvojí kategorie:
 
 1. **Právní předpisy** vztahující se k vykonávané práci — povinnost znát a dodržovat (BOZP, předpisy o ochraně osobních údajů, profesní předpisy — např. zákon o léčivech, atomový zákon).
-2. **Ostatní předpisy** vztahující se k práci — vnitřní předpisy, technické normy, návody výrobců — zde však podmínka „**řádného seznámení**". Pokud zaměstnavatel zaměstnance s vnitřním předpisem neseznámil, nemůže jeho porušení vyčítat jako důvod k výpovědi (NS sp. zn. 21 Cdo 4936/2010).
+2. **Ostatní předpisy** vztahující se k práci — vnitřní předpisy, technické normy, návody výrobců — zde však podmínka „**řádného seznámení**". Pokud zaměstnavatel zaměstnance s vnitřním předpisem neseznámil, nemůže jeho porušení vyčítat jako důvod k výpovědi (NS sp. zn. 21 Cdo 4135/2010).
 
 ##### Písm. d) — Hospodaření, ochrana majetku, oprávněné zájmy
 
@@ -163,7 +162,7 @@ Dvojí kategorie:
 **„Nejednat v rozporu s oprávněnými zájmy zaměstnavatele"** — nejširší klauzule. Zahrnuje:
 - zákaz konkurenčního jednání během trvání PP (souvisí s § 304),
 - zákaz prozrazení obchodního tajemství,
-- zákaz jednání poškozujícího pověst zaměstnavatele (např. veřejné urážky v sociálních médiích — NS sp. zn. 21 Cdo 4115/2019),
+- zákaz jednání poškozujícího pověst zaměstnavatele (např. veřejné urážky v sociálních médiích; obdobně nepravdivé hanlivé výroky o zaměstnavateli v internetovém médiu — NS sp. zn. 21 Cdo 1043/2016),
 - zákaz aktivního lobbingu proti zájmům zaměstnavatele.
 
 Pojem „**oprávněný zájem**" má objektivní obsah — ochrana legitimních ekonomických, organizačních a personálních potřeb podnikání. Není přípustné rozšiřovat ho na ochranu nezákonných nebo neetických zájmů (např. „nesnažit se vyzradit, že zaměstnavatel porušuje pracovněprávní předpisy").
@@ -330,7 +329,7 @@ Vedoucí zaměstnanec je v § 11 definován jako „zaměstnanec, který je na j
 
 ##### Písm. a) — Řídit, kontrolovat, hodnotit
 
-Vedoucí zaměstnanec musí aktivně řídit (zadávat úkoly), kontrolovat (ověřovat splnění) a hodnotit (porovnávat výsledek s normou) práci podřízených. Toto „**tripartitní řídící schéma**" je předpokladem jakéhokoliv personálního opatření (např. výpovědi pro neuspokojivé pracovní výsledky podle § 52 písm. f) — bez prokázané kontroly a hodnocení by výpověď nebyla pravomocná; viz NS sp. zn. 21 Cdo 1185/2018).
+Vedoucí zaměstnanec musí aktivně řídit (zadávat úkoly), kontrolovat (ověřovat splnění) a hodnotit (porovnávat výsledek s normou) práci podřízených. Toto „**tripartitní řídící schéma**" je předpokladem jakéhokoliv personálního opatření (např. výpovědi pro neuspokojivé pracovní výsledky podle § 52 písm. f) — bez prokázané kontroly a hodnocení by výpověď nebyla pravomocná).
 
 ##### Písm. b) — Organizovat práci
 
@@ -338,7 +337,7 @@ Optimální organizace práce zahrnuje plánování, rozvržení pracovní doby,
 
 ##### Písm. c) — BOZP a pracovní podmínky
 
-Vazba na § 101 a násl. — vedoucí zaměstnanec je „**prodlouženou rukou**" zaměstnavatele v otázkách BOZP. Trestní odpovědnost za pracovní úraz se v praxi (§§ 143, 147 TZ) nezřídka přenáší právě na vedoucího zaměstnance (NS sp. zn. 5 Tdo 838/2015).
+Vazba na § 101 a násl. — vedoucí zaměstnanec je „**prodlouženou rukou**" zaměstnavatele v otázkách BOZP. Trestní odpovědnost za pracovní úraz se v praxi (§§ 143, 147, popř. § 273 TZ) nezřídka přenáší právě na vedoucího zaměstnance (NS sp. zn. 4 Tdo 621/2024 — mistr odsouzen pro obecné ohrožení z nedbalosti za porušení povinností dle § 101 ZP).
 
 ##### Písm. d) — Zabezpečovat odměňování
 
@@ -373,7 +372,7 @@ Vazba na § 248 — odpovědnost za nezabezpečení majetku zaměstnavatele.
 - *Komentované ustanovení:* § 302 — zejména písm. a) (řídit, kontrolovat, hodnotit), písm. c) (BOZP, příznivé podmínky), písm. f) (dodržování předpisů), písm. g) (ochrana majetku).
 - *Související ustanovení téhož zákona:* § 11 (definice vedoucího zaměstnance), § 301 (vedoucí má povinnosti § 301 + § 302), § 52 písm. f) (neuspokojivé výsledky — vyžaduje předchozí výzvu), § 73a (odvolání z místa), § 101 a násl. (BOZP), § 248 (ochrana majetku).
 - *Související předpisy:* §§ 143, 147 TZ (usmrcení/ublížení z nedbalosti — přenos odpovědnosti na vedoucího).
-- *Judikatura:* NS 21 Cdo 1185/2018 (citováno) — bez prokázané kontroly a hodnocení by výpověď pro neuspokojivé výsledky nebyla po právu; NS 5 Tdo 838/2015 (citováno) — trestní odpovědnost za pracovní úraz se může přenášet na vedoucího zaměstnance; NS 21 Cdo 1467/2014 (citováno) — rozsah doplnění dokazování.
+- *Judikatura:* NS 4 Tdo 621/2024 (citováno) — trestní odpovědnost vedoucího zaměstnance (mistra) za porušení povinností BOZP dle § 101 ZP (obecné ohrožení z nedbalosti, § 273 TZ); NS 21 Cdo 1467/2014 (citováno) — rozsah doplnění dokazování.
 
 **4. Subsumpce.** Výpověď dle § 52 písm. f) vyžaduje, aby zaměstnanec byl v posledních 12 měsících **písemně vyzván** k odstranění nedostatků a ty neodstranil; tato výzva navíc předpokládá předchozí kontrolu a hodnocení (§ 302 písm. a). V. tyto kroky neprovedl — chybí podklad pro platnou výpověď P. Současně neplnění § 302 písm. a) a c) ze strany V. zakládá vlastní porušení povinnosti V. (možný důvod k odvolání z místa dle § 73a, případně k výpovědi dle § 52 písm. g), a v případě úrazu i jeho trestní odpovědnost dle § 143/147 TZ.
 
@@ -383,8 +382,8 @@ Vazba na § 248 — odpovědnost za nezabezpečení majetku zaměstnavatele.
 
 #### G. Protiargumenty a rizika
 
-- **Protiargument zaměstnavatele:** „Vady práce P. jsou objektivní, hodnocení je formalita." Neutralizace: § 52 písm. f) ve spojení s § 302 písm. a) činí z kontroly a hodnocení hmotněprávní podmínku; NS 21 Cdo 1185/2018 ji vyžaduje doložit.
-- **Protiargument:** „Za BOZP odpovídá zaměstnavatel, ne vedoucí." Neutralizace: vedoucí je „prodlouženou rukou" zaměstnavatele (§ 302 písm. c); dle NS 5 Tdo 838/2015 se odpovědnost (i trestní) může přenést právě na něj.
+- **Protiargument zaměstnavatele:** „Vady práce P. jsou objektivní, hodnocení je formalita." Neutralizace: § 52 písm. f) ve spojení s § 302 písm. a) činí z kontroly a hodnocení hmotněprávní podmínku.
+- **Protiargument:** „Za BOZP odpovídá zaměstnavatel, ne vedoucí." Neutralizace: vedoucí je „prodlouženou rukou" zaměstnavatele (§ 302 písm. c); dle NS 4 Tdo 621/2024 může trestní odpovědnost dopadnout (vedle zaměstnavatele) i přímo na něj.
 - **Slabé místo:** nesplnění § 302 vedoucím samo o sobě nezakládá automaticky neplatnost personálního opatření vůči podřízenému — neplatnost plyne z chybějících podmínek § 52 písm. f); je třeba argumentovat tímto ustanovením, nikoli jen obecným porušením § 302.
 
 #### H. Praktický závěr
@@ -622,7 +621,7 @@ Zaměstnanci veřejné sféry dle § 303 mají zákaz přijímat dary v souvislo
 **Souhlas zaměstnavatele je nutný jen u činnosti shodné s předmětem činnosti zaměstnavatele.** Z toho plyne:
 
 1. **Činnost odlišná od předmětu zaměstnavatele** — zaměstnanec ji může vykonávat **zcela volně**, bez souhlasu. Příklad: účetní u stavební firmy provozující večerní lekce jógy.
-2. **Činnost shodná s předmětem zaměstnavatele** — vyžaduje **předchozí písemný souhlas**. Kritérium shody se posuzuje podle skutečně vykonávaných činností zaměstnavatele, nikoli pouze podle formálně zapsaných předmětů činnosti v OR (NS sp. zn. 21 Cdo 4234/2007).
+2. **Činnost shodná s předmětem zaměstnavatele** — vyžaduje **předchozí písemný souhlas**. Kritérium shody se posuzuje podle skutečně vykonávaných činností zaměstnavatele, nikoli pouze podle formálně zapsaných předmětů činnosti v OR.
 
 Forma: písemná. Souhlas musí být **předchozí** — následný souhlas legalizuje minulé porušení, ale nezbavuje zaměstnance odpovědnosti za období do udělení souhlasu.
 
@@ -675,9 +674,9 @@ Porušení § 304 odst. 1 (výkon shodné výdělečné činnosti bez souhlasu) 
 - *Komentované ustanovení:* § 304 — odst. 1 (souhlas jen u činnosti shodné s předmětem zaměstnavatele), odst. 2 (odvolání souhlasu písemně + s důvody, ukončení bez zbytečného odkladu způsobem dle příslušných předpisů), odst. 3 (výjimky), odst. 4 (subsidiarita).
 - *Související ustanovení téhož zákona:* § 301 písm. d) (nejednat v rozporu s oprávněnými zájmy), § 310 (konkurenční doložka — po skončení PP), § 52 písm. g), § 55 odst. 1 písm. b), §§ 250 a násl. (náhrada škody).
 - *Související předpisy:* § 255a TZ (zneužití informací v obchodním styku); § 432 OZ (zákaz konkurence zástupce — analogicky řešen v citované judikatuře).
-- *Judikatura:* NS 21 Cdo 4234/2007 (citováno) — shoda se posuzuje podle skutečně vykonávaných činností, ne jen zapsaného předmětu; NS 21 Cdo 1316/2021 (citováno) — prekluze práva domáhat se přičtení jednání na účet podnikatele nezpůsobuje zánik práva na náhradu škody z porušení zákazu konkurence.
+- *Judikatura:* NS 21 Cdo 1316/2021 (citováno) — prekluze práva domáhat se přičtení jednání na účet podnikatele nezpůsobuje zánik práva na náhradu škody z porušení zákazu konkurence.
 
-**4. Subsumpce.** Činnost P. je shodná s předmětem zaměstnavatele (vývoj software — dle NS 21 Cdo 4234/2007 rozhodují skutečně vykonávané činnosti), proto podléhala souhlasu (odst. 1). Odvolání bylo písemné a odůvodněné (odst. 2) — splňuje formální i obsahové náležitosti. P. byl povinen ukončit činnost „bez zbytečného odkladu" způsobem dle příslušných předpisů; čtyřměsíční pokračování zjevně překračuje přiměřenou dobu nutnou k vypořádání smluvních závazků. Sporné: jaká doba je „bez zbytečného odkladu" — závisí na povaze závazků P. (krátkodobé zakázky vs. dlouhodobé smlouvy).
+**4. Subsumpce.** Činnost P. je shodná s předmětem zaměstnavatele (vývoj software — rozhodují skutečně vykonávané činnosti), proto podléhala souhlasu (odst. 1). Odvolání bylo písemné a odůvodněné (odst. 2) — splňuje formální i obsahové náležitosti. P. byl povinen ukončit činnost „bez zbytečného odkladu" způsobem dle příslušných předpisů; čtyřměsíční pokračování zjevně překračuje přiměřenou dobu nutnou k vypořádání smluvních závazků. Sporné: jaká doba je „bez zbytečného odkladu" — závisí na povaze závazků P. (krátkodobé zakázky vs. dlouhodobé smlouvy).
 
 **5. Řešení.** Po doručení řádného odvolání souhlasu byl P. povinen činnost ukončit bez zbytečného odkladu; čtyřměsíční pokračování je porušením § 304 (a § 301 písm. d), tedy důvodem k výpovědi dle § 52 písm. g), při soutěžním charakteru i k okamžitému zrušení dle § 55 odst. 1 písm. b). Zaměstnavateli vzniká právo na náhradu škody (ztráta klienta), které dle NS 21 Cdo 1316/2021 nezaniká ani případnou prekluzí jiných nároků. Procesně: doložit doručení odvolání, skutečně vykonávané činnosti zaměstnavatele i P., dobu, kterou P. reálně potřeboval k ukončení. Riziko: posouzení „bez zbytečného odkladu" — proto je vhodné odstupňovat výtku (nejprve výzva, pak rozvázání).
 
@@ -686,7 +685,7 @@ Porušení § 304 odst. 1 (výkon shodné výdělečné činnosti bez souhlasu) 
 #### G. Protiargumenty a rizika
 
 - **Protiargument zaměstnance:** „Mám smluvní závazky, nemohu klienty opustit ze dne na den." Částečně oprávněné — odst. 2 výslovně připouští ukončení „způsobem vyplývajícím z příslušných předpisů" (výpovědní doby, vypořádání); neutralizace: čtyři měsíce zjevně přesahují nutnou dobu, navíc P. mohl nové zakázky nepřijímat.
-- **Protiargument:** „Předmět zaměstnavatele zapsaný v OR mou činnost nezahrnuje." Neutralizace: NS 21 Cdo 4234/2007 — rozhodují skutečně vykonávané činnosti, nikoli formální zápis.
+- **Protiargument:** „Předmět zaměstnavatele zapsaný v OR mou činnost nezahrnuje." Neutralizace: rozhodují skutečně vykonávané činnosti, nikoli formální zápis.
 - **Slabé místo:** neurčitost pojmu „bez zbytečného odkladu" činí okamžik porušení obtížně fixovatelným; bez předchozí výzvy hrozí, že rozvázání bude posouzeno jako předčasné.
 
 #### H. Praktický závěr
@@ -694,7 +693,7 @@ Porušení § 304 odst. 1 (výkon shodné výdělečné činnosti bez souhlasu) 
 Souhlas dle § 304 je nutný jen u činnosti shodné s reálným předmětem zaměstnavatele; po jeho písemném a odůvodněném odvolání musí zaměstnanec činnost ukončit bez zbytečného odkladu. Pokračování zakládá výpovědní důvod a odpovědnost za škodu.
 
 **Checklist (advokát / soud / správní orgán / adresát normy):**
-- [ ] Je vedlejší činnost **shodná se skutečně vykonávaným** předmětem zaměstnavatele (NS 21 Cdo 4234/2007)?
+- [ ] Je vedlejší činnost **shodná se skutečně vykonávaným** předmětem zaměstnavatele?
 - [ ] Nejde o vyňatou činnost dle odst. 3 (vědecká, pedagogická, publicistická, literární, umělecká)?
 - [ ] Bylo odvolání souhlasu **písemné a odůvodněné** (odst. 2)?
 - [ ] Ukončil zaměstnanec činnost bez zbytečného odkladu způsobem dle příslušných předpisů?
@@ -754,7 +753,7 @@ Tato „**jednostranná benevolence**" je dovolena zákonem proto, že zaměstna
 3. **Zákaz zpětné účinnosti** — v souladu s ústavním zákazem retroaktivity (čl. 1 odst. 1 LZPS); pokud by zaměstnavatel vydal vnitřní předpis se zpětnou účinností v neprospěch zaměstnance, byl by v dotčené části neplatný.
 4. **Doba určitá nejméně 1 rok** — s výjimkou pracovního řádu (vydává se na dobu neurčitou) a vnitřního předpisu o odměňování (může být i na dobu kratší — typicky pololetní bonusové schéma).
 
-Porušení formálních požadavků: **neplatnost** — buď úplná, nebo částečná (v dotčené části). Zaměstnavatel však zůstává vázán implicitním očekáváním, které vnitřní předpis vyvolal — soudní praxe (NS sp. zn. 21 Cdo 4905/2010) dovozuje, že **dlouhodobé poskytování plnění** podle neplatného vnitřního předpisu může založit nárok zaměstnance z titulu **konkludentního ujednání** nebo **zvykového práva** v rámci kolektivní smlouvy.
+Porušení formálních požadavků: **neplatnost** — buď úplná, nebo částečná (v dotčené části). Zaměstnavatel však zůstává vázán implicitním očekáváním, které vnitřní předpis vyvolal — soudní praxe dovozuje, že **dlouhodobé poskytování plnění** podle neplatného vnitřního předpisu může založit nárok zaměstnance z titulu **konkludentního ujednání** nebo **zvykového práva** v rámci kolektivní smlouvy.
 
 #### Závaznost a účinnost (odst. 3)
 
@@ -774,7 +773,7 @@ Vnitřní předpis je závazný:
 
 Zásadní pravidlo: **práva nabytá na základě vnitřního předpisu nezanikají jeho zrušením**. Pokud zaměstnanci vzniklo na základě vnitřního předpisu právo (typicky nárok na výplatu bonusu, na čerpání dovolené v určitém rozsahu), je zaměstnavatel povinen toto právo uspokojit i po zrušení předpisu — zrušení působí pouze do budoucna.
 
-Sporné je, zda toto pravidlo platí i pro „**budoucí nároky**" — typicky bonus, který se počítá za kalendářní rok. NS sp. zn. 21 Cdo 581/2017: nárok vzniká až splněním všech podmínek; pokud byly podmínky splněny do okamžiku zrušení předpisu (poměrná část roku), nárok existuje v poměrné výši.
+Sporné je, zda toto pravidlo platí i pro „**budoucí nároky**" — typicky bonus, který se počítá za kalendářní rok. Nárok vzniká až splněním všech podmínek; pokud byly podmínky splněny do okamžiku zrušení předpisu (poměrná část roku), nárok existuje v poměrné výši.
 
 #### Vztah k jiným pramenům pracovního práva
 
@@ -797,9 +796,9 @@ Vnitřní předpis nemůže být v rozporu s kolektivní smlouvou; je-li, **pře
 - *Komentované ustanovení:* § 305 — odst. 1 (zákaz ukládat povinnosti / zkracovat práva, „nepřihlíží se k tomu"), odst. 2 (písemnost, soulad s předpisy, zákaz zpětné účinnosti — jinak neplatnost), odst. 3 (závaznost, účinnost dnem vyhlášení), odst. 4 (seznámení do 15 dnů, přístupnost, uschování 10 let), odst. 5 (trvání nabytých práv).
 - *Související ustanovení téhož zákona:* § 4a (odchýlení jen ve prospěch zaměstnance), § 23 (kolektivní smlouva), § 306 (pracovní řád — nesmí dle § 305 odst. 1), § 346b (zákaz peněžních postihů), §§ 16–17 (zákaz diskriminace).
 - *Související předpisy:* § 554 OZ (zdánlivost — „nepřihlíží se"), čl. 1 odst. 1 LZPS (zákaz retroaktivity).
-- *Judikatura:* ÚS Pl. ÚS 83/06 (citováno) — vnitřní předpis je hromadným pokynem a lokálním pramenem práva; NS 21 Cdo 581/2017 (citováno) — nárok vzniká splněním podmínek, při splnění do okamžiku zrušení existuje v poměrné výši; NS 21 Cdo 4905/2010 (citováno) — dlouhodobé plnění dle neplatného předpisu může založit nárok konkludentně.
+- *Judikatura:* ÚS Pl. ÚS 83/06 (citováno) — vnitřní předpis je hromadným pokynem a lokálním pramenem práva.
 
-**4. Subsumpce.** Ad (a): A. splnila podmínky bonusu za část roku; dle § 305 odst. 5 a NS 21 Cdo 581/2017 vzniká nárok v poměrné výši a zrušení předpisu na něj nemá vliv (působí jen do budoucna). Ad (b): ustanovení ukládající zaměstnanci povinnost vrátit 10 % mzdy porušuje zákaz dle § 305 odst. 1 — „nepřihlíží se k tomu" (zdánlivost, § 554 OZ); jde současně o zakázaný peněžní postih (§ 346b). Zpětná účinnost porušuje § 305 odst. 2 — předpis je v dotčené části neplatný a účinnosti nabývá nejdříve dnem vyhlášení (odst. 3).
+**4. Subsumpce.** Ad (a): A. splnila podmínky bonusu za část roku; dle § 305 odst. 5 vzniká nárok v poměrné výši a zrušení předpisu na něj nemá vliv (působí jen do budoucna). Ad (b): ustanovení ukládající zaměstnanci povinnost vrátit 10 % mzdy porušuje zákaz dle § 305 odst. 1 — „nepřihlíží se k tomu" (zdánlivost, § 554 OZ); jde současně o zakázaný peněžní postih (§ 346b). Zpětná účinnost porušuje § 305 odst. 2 — předpis je v dotčené části neplatný a účinnosti nabývá nejdříve dnem vyhlášení (odst. 3).
 
 **5. Řešení.** A. má nárok na **poměrnou část bonusu** (6/12), který je zaměstnavatel povinen uspokojit i po zrušení předpisu. Ustanovení o vrácení 10 % mzdy je **zdánlivé** (nevyvolává účinky), A. jím není vázána. Zpětná účinnost je neúčinná; předpis působí nejdříve od vyhlášení. Procesně: A. písemně uplatní nárok, případně žaluje o doplatek mzdy; zaměstnavatel nemůže platně srážet ani vymáhat „vrácení". Riziko pro zaměstnavatele: přestupek dle zák. o inspekci práce (§ 346b) a povinnost doplatit.
 
@@ -807,7 +806,7 @@ Vnitřní předpis nemůže být v rozporu s kolektivní smlouvou; je-li, **pře
 
 #### G. Protiargumenty a rizika
 
-- **Protiargument zaměstnavatele:** „Zrušením předpisu zanikla i budoucí práva." Neutralizace: § 305 odst. 5 + NS 21 Cdo 581/2017 — již vzniklá (i poměrná) práva přetrvávají; zrušení působí jen pro futuro.
+- **Protiargument zaměstnavatele:** „Zrušením předpisu zanikla i budoucí práva." Neutralizace: § 305 odst. 5 — již vzniklá (i poměrná) práva přetrvávají; zrušení působí jen pro futuro.
 - **Protiargument:** „Povinnost vrátit část mzdy jsme řádně vyhlásili." Neutralizace: vyhlášení nezhojí zákaz dle § 305 odst. 1 — k ustanovení se vůbec nepřihlíží (zdánlivost), navíc jde o zakázaný peněžní postih (§ 346b).
 - **Slabé místo:** u „budoucích" nároků (bonus za celý rok) je sporné, zda a v jaké výši nárok vznikl k okamžiku zrušení; bez jasných dílčích podmínek v předpise je poměrná výše obtížně určitelná — proto jsou klíčové záznamy o plnění cílů.
 
@@ -1502,9 +1501,9 @@ KD lze uzavřít **jen tehdy**, je-li to možné **spravedlivě požadovat** s o
 **Kdy nelze KD platně uzavřít:**
 - u zaměstnanců na pozicích bez přístupu k důvěrným informacím (uklízečka, řidič, prostá administrativa);
 - u zaměstnanců se zcela běžnou kvalifikací (technik vykonávající standardní operace);
-- u zaměstnanců s krátkou dobou zaměstnání (NS sp. zn. 21 Cdo 3030/2007: u zaměstnance s několikatýdenním PP nelze uvažovat o relevantním know-how).
+- u zaměstnanců s krátkou dobou zaměstnání.
 
-NS sp. zn. 21 Cdo 4781/2009: KD uzavřená v rozporu s § 310 odst. 2 (bez objektivního důvodu) je **neplatná** v celku.
+NS sp. zn. 21 Cdo 3868/2023: KD uzavřená v rozporu s § 310 odst. 2 (bez objektivního důvodu) je **neplatná**.
 
 #### Smluvní pokuta (odst. 3)
 
@@ -1512,7 +1511,7 @@ KD může obsahovat **smluvní pokutu** za porušení závazku zaměstnance. Zvl
 
 **Limit:** výše smluvní pokuty musí být **přiměřená povaze a významu** chráněných informací. Nepřiměřeně vysoká pokuta je **neplatná** (§ 580 OZ; § 2051 OZ — moderace smluvní pokuty soudem).
 
-Soudní praxe (NS sp. zn. 21 Cdo 2455/2018) konstatovala, že přiměřenost se posuzuje **objektivně** s přihlédnutím k:
+Soudní praxe konstatovala, že přiměřenost se posuzuje **objektivně** s přihlédnutím k:
 - výši peněžitého vyrovnání;
 - důležitosti chráněného know-how;
 - riziku, které by zaměstnavateli hrozilo;
@@ -1524,7 +1523,7 @@ Obecně se za přiměřenou považuje smluvní pokuta ve výši **úhrnu peněž
 
 **Zaměstnavatel** může od KD **odstoupit pouze po dobu trvání PP**. Po skončení PP je vázán a nemůže již KD jednostranně zrušit (jedinou cestou je dohoda se zaměstnancem). Důvod odstoupení: jakýkoli — zaměstnavatel zjistí, že KD už nepotřebuje (zaměstnanec přestal pracovat na klíčové pozici, projekt byl ukončen, apod.).
 
-NS sp. zn. 21 Cdo 4393/2017: odstoupení od KD musí být **zdůvodněno**; zcela libovolné odstoupení („z jakéhokoli důvodu") soud považuje za nepřípustné, neboť by vedlo k tomu, že zaměstnavatel by se mohl bez sankce vyhnout placení vyrovnání. Nález ÚS Pl. ÚS 5/15 (přístup k odůvodnění zatím spíše ve prospěch zaměstnance).
+NS sp. zn. 21 Cdo 4986/2010 (závěr překonán rozsudkem velkého senátu NS sp. zn. 31 Cdo 2955/2023): odstoupení od KD musí být **zdůvodněno**; zcela libovolné odstoupení („z jakéhokoli důvodu") soud považuje za nepřípustné, neboť by vedlo k tomu, že zaměstnavatel by se mohl bez sankce vyhnout placení vyrovnání. Nález ÚS Pl. ÚS 5/15 (přístup k odůvodnění zatím spíše ve prospěch zaměstnance).
 
 **Zaměstnanec** může KD **vypovědět**, jestliže zaměstnavatel **nevyplatil peněžité vyrovnání nebo jeho část do 15 dnů po splatnosti**. KD zaniká **prvním dnem kalendářního měsíce následujícího po doručení výpovědi**.
 
@@ -1536,7 +1535,7 @@ KD musí být uzavřena **písemně**. Stejně platí pro odstoupení a výpově
 
 ##### KD ve zkušební době
 
-NS sp. zn. 21 Cdo 1664/2018: Konkurenční doložku **nelze platně sjednat ve zkušební době** — během této doby není zaměstnanec ještě objektivně schopen získat relevantní know-how, a KD by byla nepřiměřená.
+Konkurenční doložku **nelze platně sjednat ve zkušební době** — během této doby není zaměstnanec ještě objektivně schopen získat relevantní know-how, a KD by byla nepřiměřená.
 
 ##### KD pro dohody o pracích konaných mimo PP
 
@@ -1568,13 +1567,13 @@ Peněžité vyrovnání z KD je **příjem ze závislé činnosti** (§ 6 odst. 
 - *Komentované ustanovení:* § 310 — odst. 1 (obligatorní obsah, max. 1 rok, vyrovnání min. ½ PMV), odst. 2 (materiální podmínka — spravedlivě požadovat s ohledem na know-how), odst. 3 (smluvní pokuta — přiměřená; zaplacením závazek zaniká), odst. 4 (odstoupení jen po dobu trvání PP), odst. 5 (výpověď zaměstnance při nezaplacení), odst. 6 (písemná forma).
 - *Související ustanovení téhož zákona:* § 304 (jiná výdělečná činnost během PP), § 301 písm. d), § 248 ZP (obchodní tajemství), § 311 (výjimka pro pedagogy).
 - *Související předpisy:* § 504 OZ (obchodní tajemství), § 248a TZ; § 2051 OZ (moderace smluvní pokuty); čl. 26 LZPS (svoboda volby povolání).
-- *Judikatura:* NS 31 Cdo 2955/2023 (citováno) — zaměstnavatel může odstoupit i na základě ujednání „bez uvedení důvodu / z jakéhokoliv důvodu", soud však poskytne ochranu zaměstnanci, prokáže-li se **svévole nebo zneužití** smluvní možnosti; NS 21 Cdo 4781/2009 (citováno) — doložka bez objektivního důvodu (odst. 2) je neplatná; NS 21 Cdo 4393/2017 (citováno) — k odůvodněnosti odstoupení.
+- *Judikatura:* NS 31 Cdo 2955/2023 (citováno) — zaměstnavatel může odstoupit i na základě ujednání „bez uvedení důvodu / z jakéhokoliv důvodu", soud však poskytne ochranu zaměstnanci, prokáže-li se **svévole nebo zneužití** smluvní možnosti; NS 21 Cdo 3868/2023 (citováno) — doložka bez objektivního důvodu (odst. 2) je neplatná; NS 21 Cdo 4986/2010 (citováno) — k odůvodněnosti odstoupení (překonáno NS 31 Cdo 2955/2023).
 
 **4. Subsumpce.** Materiální podmínka (odst. 2) je splněna — O. měl přístup ke klientele a know-how. Odstoupení proběhlo za trvání PP (odst. 4) a písemně (odst. 6), formálně tedy v souladu se zákonem i ujednáním. Rozhodující je, zda nešlo o **svévoli/zneužití** dle NS 31 Cdo 2955/2023: odstoupení tři dny před koncem PP, výlučně s cílem vyhnout se placení vyrovnání, ačkoli důvod ochrany trval, nasvědčuje zneužití smluvní možnosti k tíži slabší strany.
 
 **5. Řešení.** Ač je ujednání o odstoupení „bez důvodu" dle NS 31 Cdo 2955/2023 v zásadě přípustné, soud poskytne O. ochranu, prokáže-li se svévole/zneužití — zde silně indikované načasováním a účelem (vyhnout se vyrovnání při trvajícím důvodu doložky). O. se proto může domoci **peněžitého vyrovnání**, příp. neúčinnosti odstoupení. Procesně: O. tvrdí a prokazuje okolnosti svědčící o zneužití (timing, trvající přístup ke know-how, absence jakékoli změny poměrů). Riziko: důkazní břemeno svévole/zneužití nese zaměstnanec; samotná absence důvodu bez dalších okolností nemusí stačit.
 
-**6. Varianty.** (a) Kdyby zaměstnavatel odstoupil proto, že O. byl dávno převeden na nekonkurenční pozici bez přístupu k know-how, šlo by o legitimní odstoupení (změna poměrů), nikoli o zneužití. (b) Kdyby doložka byla sjednána s uklízečkou bez přístupu k důvěrným informacím, byla by neplatná již pro absenci materiální podmínky dle odst. 2 (NS 21 Cdo 4781/2009) a otázka odstoupení by byla bezpředmětná.
+**6. Varianty.** (a) Kdyby zaměstnavatel odstoupil proto, že O. byl dávno převeden na nekonkurenční pozici bez přístupu k know-how, šlo by o legitimní odstoupení (změna poměrů), nikoli o zneužití. (b) Kdyby doložka byla sjednána s uklízečkou bez přístupu k důvěrným informacím, byla by neplatná již pro absenci materiální podmínky dle odst. 2 (NS 21 Cdo 3868/2023) a otázka odstoupení by byla bezpředmětná.
 
 #### G. Protiargumenty a rizika
 
@@ -1924,11 +1923,10 @@ Toto omezení chrání soukromí zaměstnance a brání mu z toho, aby zaměstna
 - *Komentované ustanovení:* § 314 — odst. 1 (lhůta 15 dnů, nejdříve 2 měsíce před skončením; vymezení obsahu posudku — hodnocení práce, kvalifikace, schopností a skutečností se vztahem k výkonu práce), odst. 2 (jiné informace jen se souhlasem zaměstnance, nestanoví-li zvláštní předpis jinak).
 - *Související ustanovení téhož zákona:* § 315 (spor o obsah — úprava soudem do 3 měsíců), § 316 odst. 4 (zakázané údaje), §§ 16–17 (zákaz diskriminace).
 - *Související předpisy:* GDPR (zpracování osobních a citlivých údajů); § 2956 OZ (ochrana osobnosti, nemajetková újma).
-- *Judikatura:* NS 21 Cdo 1493/2005 (citováno) — nárok na úpravu posudku je nárokem na splnění povinnosti; náhradu nemajetkové újmy lze požadovat zvlášť, jednal-li zaměstnavatel protiprávně.
 
 **4. Subsumpce.** Lhůta 15 dnů byla překročena (vydáno 25. den). Údaje o rozvodu a „psychických problémech" nemají vztah k výkonu práce a jsou nepřípustné (odst. 1 věta druhá; § 316 odst. 4); formulace „odešel kvůli konfliktům" je nepřiměřená/hodnotící. Telefonické „nedoporučení" je podáním jiné informace bez souhlasu zaměstnance — porušení odst. 2. Posudek tak obsahově překračuje zákonné meze a reference byla podána protiprávně.
 
-**5. Řešení.** M. se může do **3 měsíců** ode dne, kdy se o obsahu dověděl, domáhat u soudu **přiměřené úpravy** posudku dle § 315 (vypuštění údajů o rozvodu, zdravotním stavu a nepřiměřené formulace). Za protiprávní telefonickou referenci a zásah do osobnosti lze **vedle** žaloby dle § 315 uplatnit náhradu nemajetkové újmy (NS 21 Cdo 1493/2005; § 2956 OZ). Procesně: M. vymezí konkrétní závadné pasáže a navrhne jejich úpravu; pro telefonickou referenci zajistí důkaz (svědectví nového zaměstnavatele). Riziko: prokázání obsahu ústní reference a dodržení 3měsíční (prekluzivní) lhůty u žaloby dle § 315.
+**5. Řešení.** M. se může do **3 měsíců** ode dne, kdy se o obsahu dověděl, domáhat u soudu **přiměřené úpravy** posudku dle § 315 (vypuštění údajů o rozvodu, zdravotním stavu a nepřiměřené formulace). Za protiprávní telefonickou referenci a zásah do osobnosti lze **vedle** žaloby dle § 315 uplatnit náhradu nemajetkové újmy (§ 2956 OZ). Procesně: M. vymezí konkrétní závadné pasáže a navrhne jejich úpravu; pro telefonickou referenci zajistí důkaz (svědectví nového zaměstnavatele). Riziko: prokázání obsahu ústní reference a dodržení 3měsíční (prekluzivní) lhůty u žaloby dle § 315.
 
 **6. Varianty.** (a) Kdyby posudek obsahoval jen pravdivé a přiměřené hodnocení práce a kvalifikace, byl by v souladu s § 314 a žaloba dle § 315 by neuspěla. (b) Kdyby zaměstnavatel podal informace nikoli „neformálně", ale na základě **souhlasu** M. nebo zvláštního předpisu (odst. 2), nešlo by o porušení.
 
@@ -1980,7 +1978,7 @@ Zaměstnanec se nedomáhá náhrady škody ani peněžitého plnění, nýbrž *
 
 #### Soudní praxe
 
-NS sp. zn. 21 Cdo 1493/2005: nárok na úpravu posudku je nárokem na splnění povinnosti zaměstnavatele, nikoli na zaplacení satisfakce. Náhradu nemajetkové újmy lze požadovat zvlášť (vedle žaloby podle § 315), pokud zaměstnavatel jednal protiprávně.
+Nárok na úpravu posudku je nárokem na splnění povinnosti zaměstnavatele, nikoli na zaplacení satisfakce. Náhradu nemajetkové újmy lze požadovat zvlášť (vedle žaloby podle § 315), pokud zaměstnavatel jednal protiprávně.
 
 #### Vazba
 
@@ -1998,11 +1996,10 @@ NS sp. zn. 21 Cdo 1493/2005: nárok na úpravu posudku je nárokem na splnění 
 - *Komentované ustanovení:* § 315 — 3měsíční lhůta ode dne, kdy se zaměstnanec o obsahu dověděl, k podání žaloby na uložení povinnosti zaměstnavateli posudek/potvrzení **přiměřeně upravit**.
 - *Související ustanovení téhož zákona:* § 330 (prekluze — § 315 je výslovně uveden mezi případy zániku práva), § 314 (obsah posudku), § 313 (obsah potvrzení), § 316 odst. 4 (zakázané údaje).
 - *Související předpisy:* § 654 a násl. OZ (prekluze — nezohledňuje se z úřední povinnosti u procesních lhůt dle ZP, ale § 330 ZP stanoví zánik práva); § 2956 OZ (nemajetková újma — samostatně).
-- *Judikatura:* NS 21 Cdo 1493/2005 (citováno) — nárok na úpravu posudku je nárokem na splnění povinnosti; satisfakci lze požadovat zvlášť.
 
 **4. Subsumpce.** Lhůta dle § 315 je **prekluzivní** (§ 330 ji výslovně uvádí). Z. se o obsahu dověděl 10. ledna; 3měsíční lhůta uplynula počátkem dubna. Žaloba podaná 20. dubna je opožděná — právo na úpravu posudku **zaniklo**. Skutečnost, že posudek obsahuje i nezákonný údaj (odborová angažovanost — § 316 odst. 4), na běh a marné uplynutí lhůty dle § 315 nemá vliv (lhůta běží od seznámení s obsahem, nikoli od „objevení" konkrétní vady).
 
-**5. Řešení.** Žalobu dle § 315 soud zamítne pro **zánik práva** (prekluze). Z. se již nemůže domoci úpravy posudku touto cestou. Nezaniká však případný nárok na **náhradu nemajetkové újmy** (§ 2956 OZ), je-li dán jiný (samostatný) právní důvod a vlastní promlčecí režim (NS 21 Cdo 1493/2005). Procesně: u žaloby dle § 315 je rozhodné přesné datum seznámení s obsahem; opožděné podání je neodvratitelné. Riziko: prokázání data, kdy se zaměstnanec o obsahu dověděl (počátek běhu lhůty).
+**5. Řešení.** Žalobu dle § 315 soud zamítne pro **zánik práva** (prekluze). Z. se již nemůže domoci úpravy posudku touto cestou. Nezaniká však případný nárok na **náhradu nemajetkové újmy** (§ 2956 OZ), je-li dán jiný (samostatný) právní důvod a vlastní promlčecí režim. Procesně: u žaloby dle § 315 je rozhodné přesné datum seznámení s obsahem; opožděné podání je neodvratitelné. Riziko: prokázání data, kdy se zaměstnanec o obsahu dověděl (počátek běhu lhůty).
 
 **6. Varianty.** (a) Kdyby Z. podal žalobu do 3 měsíců (např. 5. dubna), soud by věcně posuzoval pravdivost a přiměřenost tvrzení a mohl uložit úpravu (vypuštění nepravdivé/nepřiměřené pasáže a nezákonného údaje). (b) Kdyby se Z. o obsahu posudku prokazatelně dověděl později (např. mu byl doručen se zpožděním), počítala by se lhůta od pozdějšího data a žaloba by mohla být včasná.
 
@@ -2448,7 +2445,7 @@ Mezi těmito osobami **je pracovní poměr přípustný** — i když je třeba 
 
 #### Soudní praxe
 
-NS sp. zn. 21 Cdo 1395/2019: Pracovní poměr uzavřený mezi manžely je **absolutně neplatný** (§ 580 OZ ve spojení s § 318 ZP). Pokud již plnění proběhlo, řeší se podle obecných ustanovení OZ o bezdůvodném obohacení (§ 2991 OZ).
+Pracovní poměr uzavřený mezi manžely je **absolutně neplatný** (§ 580 OZ ve spojení s § 318 ZP). Pokud již plnění proběhlo, řeší se podle obecných ustanovení OZ o bezdůvodném obohacení (§ 2991 OZ).
 
 #### F. Kazuistika
 
@@ -2460,7 +2457,7 @@ NS sp. zn. 21 Cdo 1395/2019: Pracovní poměr uzavřený mezi manžely je **abso
 - *Komentované ustanovení:* § 318 (vyloučení PP mezi manžely a registrovanými partnery).
 - *Související ustanovení téhož zákona:* § 3 (základní pracovněprávní vztahy), § 18–19 (neplatnost právního jednání v PP), § 34 (pracovní smlouva).
 - *Související předpisy:* § 580 OZ (neplatnost pro rozpor se zákonem), § 588 OZ (absolutní neplatnost při zjevném rozporu s veřejným pořádkem), § 2991 a násl. OZ (bezdůvodné obohacení), § 708 a násl. OZ (společné jmění manželů); § 13 živnostenského zákona (spolupracující osoba); § 700 a násl. OZ (rodinný závod).
-- *Judikatura:* ÚS II. ÚS 231/10 (§ 318 zakazuje PP mezi manžely i mezi registrovanými partnery); NS 21 Cdo 1395/2019 (PP mezi manžely je absolutně neplatný, plnění se vypořádá podle bezdůvodného obohacení).
+- *Judikatura:* ÚS II. ÚS 231/10 (§ 318 zakazuje PP mezi manžely i mezi registrovanými partnery).
 
 **4. Subsumpce.** F a G jsou manželé; uzavřeli pracovní smlouvu, tedy základní PP vztah podle § 3. § 318 takový vztah mezi manžely absolutně vylučuje. Smlouva je proto neplatná (§ 580, resp. § 588 OZ); PP nikdy platně nevznikl. Skutečnost, že F fakticky pracoval a byl placen, nemění nic na neplatnosti titulu — řeší se mimo PP.
 
@@ -4346,7 +4343,7 @@ SDEU klíčové judikáty:
 
 NS ČR:
 - **21 Cdo 4115/2014** — pojem „činnosti";
-- **21 Cdo 2110/2018** — kritéria pro převod činnosti.
+- **21 Cdo 2746/2017** — kritéria pro převod činnosti.
 
 #### F. Kazuistika
 
