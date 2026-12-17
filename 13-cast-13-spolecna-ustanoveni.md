@@ -4336,9 +4336,8 @@ Práva a povinnosti vůči **bývalým zaměstnancům** (jejichž PP zanikl pře
 #### Soudní praxe SDEU a NS ČR
 
 SDEU klíčové judikáty:
-- **C-24/85 Spijkers** — kritéria identity hospodářské jednotky;
+- **24/85 Spijkers** — kritéria identity hospodářské jednotky;
 - **C-13/95 Süzen** — převzetí podstatné části zaměstnanců jako kritérium;
-- **C-292/14 Stratos** — kontinuita identity hospodářské jednotky;
 - **C-200/16 Securitas** — outsourcing služeb.
 
 NS ČR:

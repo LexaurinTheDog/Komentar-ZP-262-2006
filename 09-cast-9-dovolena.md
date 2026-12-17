@@ -950,7 +950,7 @@ Procesní povinnosti zaměstnance jsou symetrické s povinnostmi zaměstnavatele
 
 Pokud zaměstnanec nemohl dovolenou vyčerpat ani do konce **následujícího** kalendářního roku z důvodu některé z těchto překážek, **mezní lhůta se odsouvá** na dobu po skončení překážky. Zaměstnavatel je pak povinen určit dovolenou až po návratu zaměstnance.
 
-**Eurokonformní pozadí:** judikatura SDEU (*Schultz-Hoff*, *KHS* C-214/10, *Pereda* C-277/08, *NEW* C-341/14) opakovaně potvrdila, že dlouhodobá nemoc nesmí vést k propadnutí dovolené. Ve věci *KHS* však SDEU akceptoval, že **přiměřená lhůta pro převod** (15 měsíců po roce vzniku) je únosná — Soudní dvůr neuznal zaměstnanci právo akumulovat dovolenou neomezeně po sebe.
+**Eurokonformní pozadí:** judikatura SDEU (*Schultz-Hoff*, *KHS* C-214/10, *Pereda* C-277/08) opakovaně potvrdila, že dlouhodobá nemoc nesmí vést k propadnutí dovolené. Ve věci *KHS* však SDEU akceptoval, že **přiměřená lhůta pro převod** (15 měsíců po roce vzniku) je únosná — Soudní dvůr neuznal zaměstnanci právo akumulovat dovolenou neomezeně po sebe.
 
 Česká úprava § 218 odst. 5 (skončení překážky = nový počátek lhůty) je oproti judikatuře SDEU spíše **liberálnější** ve prospěch zaměstnance — neuplatňuje 15měsíční hranici, ale váže běh lhůty pevně na skončení překážky.
 
@@ -1121,7 +1121,7 @@ Hromadné čerpání **konzumuje** část roční dovolené zaměstnance — zap
 
 #### Eurokonformní hranice
 
-Hromadné čerpání nesmí mařit účel dovolené — zaměstnavatel ho nesmí používat k „nucenému proplacení" dovolené, mařit dvoutýdenní garantovanou souvislou část (§ 217 odst. 1) nebo bránit zaměstnanci ve volbě jiných období dovolené pro osobní účely. Soudní dvůr EU v rozsudku *Wienex* a *Stadt Wuppertal* (C-588/14) potvrdil, že hromadné čerpání je v souladu s unijním právem pouze za podmínky, že **regenerační účel dovolené není narušen**.
+Hromadné čerpání nesmí mařit účel dovolené — zaměstnavatel ho nesmí používat k „nucenému proplacení" dovolené, mařit dvoutýdenní garantovanou souvislou část (§ 217 odst. 1) nebo bránit zaměstnanci ve volbě jiných období dovolené pro osobní účely. Z čl. 7 směrnice 2003/88/ES plyne, že hromadné čerpání je v souladu s unijním právem pouze za podmínky, že **regenerační účel dovolené není narušen**.
 
 #### F. Kazuistika
 
@@ -1133,7 +1133,6 @@ Hromadné čerpání nesmí mařit účel dovolené — zaměstnavatel ho nesmí
 - *Komentované ustanovení:* § 220 (hromadné čerpání — dohoda s odbory, souhlas rady zaměstnanců, provozní nezbytnost, max. 2 týdny / 4 týdny u uměleckých souborů).
 - *Související ustanovení téhož zákona:* § 217 (určení čerpání a 2týdenní souvislá část); § 281 a násl. (rada zaměstnanců); § 218 (vyčerpání v roce vzniku).
 - *Související předpisy:* čl. 7 směrnice 2003/88/ES.
-- *Judikatura:* SDEU *Stadt Wuppertal* (C-588/14) — hromadné čerpání je přípustné, jen není-li narušen regenerační účel dovolené.
 
 **4. Subsumpce.** § 220 podmiňuje hromadné čerpání (i) dohodou s odborovou organizací (působí-li u zaměstnavatele), (ii) souhlasem rady zaměstnanců (existuje-li), (iii) provozní nezbytností, a (iv) limitem max. 2 týdnů. K odbory dohodu neuzavřel a navíc překročil dvoutýdenní limit (nařídil 3 týdny, aniž jde o umělecký soubor).
 
@@ -1460,7 +1459,7 @@ Smysl pravidla: sankce za nepřítomnost musí být **bezprostředně časově n
 
 #### Eurokonformní hodnocení § 223
 
-Restriktivní úprava krácení v § 223 je v dobrém souladu s judikaturou SDEU. Soudní dvůr opakovaně potvrdil (např. *Schultz-Hoff*, *Stringer*, *Pereda*, *NEW*), že **právo na placenou dovolenou je „nedotknutelným základním sociálním právem"** unijního práva a jeho omezení musí být přísně proporcionální a odůvodněno legitimním cílem. Sankcionování zaměstnance za neomluvenou absenci krácením dovolené je legitimní, je-li:
+Restriktivní úprava krácení v § 223 je v dobrém souladu s judikaturou SDEU. Soudní dvůr opakovaně potvrdil (např. *Schultz-Hoff*, *Stringer*, *Pereda*), že **právo na placenou dovolenou je „nedotknutelným základním sociálním právem"** unijního práva a jeho omezení musí být přísně proporcionální a odůvodněno legitimním cílem. Sankcionování zaměstnance za neomluvenou absenci krácením dovolené je legitimní, je-li:
 - **Omezeno na konkrétní porušení povinností** (nikoli plošně);
 - **Proporcionální** (v rozsahu odpovídajícím závažnosti porušení — tj. hodinu za hodinu);
 - **Zachovává minimální dvoutýdenní garanci** (umožňující skutečnou regeneraci).
@@ -1477,7 +1476,7 @@ Restriktivní úprava krácení v § 223 je v dobrém souladu s judikaturou SDEU
 - *Komentované ustanovení:* § 223 odst. 1 (krácení jen za neomluveně zameškané hodiny, sčítání kratších částí směn), odst. 2 (jen za absenci téhož roku) a odst. 3 (minimální garance 2 týdnů při celoročním pracovním poměru).
 - *Související ustanovení téhož zákona:* § 348 odst. 3 (posouzení omluvenosti absence); § 213 (rozsah nároku); § 52 písm. g), § 55 odst. 1 písm. b) (výpověď / okamžité zrušení); § 250 a násl. (náhrada škody).
 - *Související předpisy:* čl. 7 směrnice 2003/88/ES; čl. 28 LZPS.
-- *Judikatura:* SDEU *Schultz-Hoff*, *Pereda*, *NEW* — právo na placenou dovolenou je nedotknutelným základním sociálním právem, jeho omezení musí být proporcionální.
+- *Judikatura:* SDEU *Schultz-Hoff*, *Pereda* — právo na placenou dovolenou je nedotknutelným základním sociálním právem, jeho omezení musí být proporcionální.
 
 **4. Subsumpce.** Krátit lze pouze za neomluveně zameškané hodiny roku 2025 (odst. 1, 2) → 100 hodin z roku 2025 lze započítat (vč. sečtených pozdních příchodů), 16 hodin z roku 2024 nikoli (zákaz přenosu sankce, odst. 2). Současně platí garance odst. 3: při celoročním pracovním poměru musí zbýt nejméně 2 týdny (80 hodin).
 
